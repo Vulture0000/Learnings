@@ -10,7 +10,21 @@ class Car{
 }
 
 function Garage() {
-  
+    <div className="garage">
+      
+      <div className="newArrivals">
+
+      </div>
+      
+      <div className = "working">
+
+      </div>
+
+      <div className="completed">
+
+      </div>
+    
+    </div>
 }
 
 export default Garage
